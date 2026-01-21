@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="AbroadVouchers" Collapsed="true">
+    <Position X="0.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAgAAICAAAAAAIAghIQAgQAAAAAAAAAAAABAAAA=</HashCode>
+      <FileName>AbroadVouchers.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Date" Collapsed="true">
+    <Position X="7.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAkAACAIICAAAAAcAEFQQAAAAQAAgABEAAgAAQAQAQ=</HashCode>
+      <FileName>Date.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KidHealthy" Collapsed="true">
+    <Position X="5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAEEIAICAQAAAAAQAkAQAEQAAAAAEAAAAAABAAAA=</HashCode>
+      <FileName>KidHealthy.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Sanatorium" Collapsed="true">
+    <Position X="2.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAIAAABAICIAAAAACAQgAQAAQAIABAAAACACABAAAA=</HashCode>
+      <FileName>Sanatorium.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Time_" Collapsed="true">
+    <Position X="9.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CGAAAAAAAABAAAAwQAECDQAAAAAAAAgAAAAjAEABgQU=</HashCode>
+      <FileName>Time_.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="VoucherManager" Collapsed="true">
+    <Position X="7.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAABAAAAEAAgAIAAAIAAAAQAAEAAAAAAEAAgAAIAAE=</HashCode>
+      <FileName>VoucherManager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Vouchers" Collapsed="true">
+    <Position X="2.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAhAAIAMICBC0ACAAAgiVQAAQAADAAAAAICHABAABI=</HashCode>
+      <FileName>Vouchers.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Struct Name="OP_Voucher" Collapsed="true">
+    <Position X="7.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>VoucherManager.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Enum Name="VoucherType" Collapsed="true">
+    <Position X="7.5" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAAAAAAAAAQAAAAAAAAAAAAAAACACAAAAAA=</HashCode>
+      <FileName>Vouchers.h</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
